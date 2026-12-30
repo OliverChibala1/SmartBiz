@@ -1,0 +1,20 @@
+P001|Cooking Oil|Groceries|4500|5500|27|5
+P002|White Sugar|Groceries|2500|3000|20|5
+p03|bread|Bakery|1250|1500|28|5
+P004|Yoyo Snack|Groceries |200|400|4|29
+P005|Breakfast Mealie Meal 25kg|Groceries|29500|33000|12|3
+P006|Roller Meal 25kg|Groceries|23000|26000|8|3
+P007|Rice 2kg|Groceries|5200|6200|16|5
+P008|Kapenta 250g|Groceries|3500|4200|5|5
+P009|Sugar Beans 1kg|Groceries|3200|4000|14|4
+P010|Iodised Salt 500g|Groceries|500|700|36|8
+P011|Peanut Butter 375g|Groceries|2700|3400|11|4
+P012|Tea Bags 25 Pack|Beverages|1700|2200|23|6
+P013|Bottled Water 500ml|Beverages|350|500|48|12
+P014|Maheu 500ml|Beverages|800|1000|9|6
+P015|Fresh Milk 1L|Dairy|2300|2800|3|5
+P016|Eggs Tray of 30|Groceries|8200|9500|7|2
+P017|Laundry Soap 800g|Household|2200|2800|20|5
+P018|Dishwashing Liquid 750ml|Household|2400|3000|10|3
+P019|Bath Soap 175g|Personal Care|1200|1600|18|5
+P020|Toothpaste 100ml|Personal Care|1900|2500|15|4

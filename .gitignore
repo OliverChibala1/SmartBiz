@@ -1,0 +1,11 @@
+/build/
+/data/
+*.exe
+*.o
+*.zip
+*.pdf
+*.docx
+.env*
+.aws/
+.vscode/
+__pycache__/
