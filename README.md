@@ -49,8 +49,4 @@ temporary copy of the fixtures.
 
 ## Project background
 
-This practice project is based on the small-business sales and stock
-management problem in the ICT-4410 C++ programming assignment from the
-University of Zambia and David Livingstone College of Education. I used
-ChatGPT for assistance with reporting features, sorting, test cases,
-sample inventory, build configuration and documentation.
+This practice project is based on the small-business sales and stock.
